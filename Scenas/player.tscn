@@ -464,13 +464,13 @@ height = 46.0
 script = ExtResource("1_qd8k4")
 
 [node name="Sprite2D" type="AnimatedSprite2D" parent="."]
-position = Vector2(-3, 9)
 scale = Vector2(1, 1.22)
 sprite_frames = SubResource("SpriteFrames_hftah")
 animation = &"new_animation_Walk"
+offset = Vector2(8, -32)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(-6, 34)
+position = Vector2(4, -13)
 shape = SubResource("CapsuleShape2D_svd3q")
 
 [node name="Camera2D" type="Camera2D" parent="."]
